@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trgott.github.io/sitemap.xml
+Sitemap: https://trgott.github.io/york/sitemap.xml
